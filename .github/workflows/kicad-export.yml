@@ -10,7 +10,7 @@ jobs:
   export-pdfs:
     runs-on: ubuntu-latest
     container:
-      image: kicad/kicad:9.0
+      image: kicad/kicad:10.0.9
       options: --user root
 
     steps:
