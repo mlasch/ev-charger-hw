@@ -152,7 +152,7 @@
 				)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "56k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "33f25108-3ee5-45e3-815e-7f0274e4a33e")
@@ -200,7 +200,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C23206"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6637,7 +6637,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "470k"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8b2932ca-3956-4796-9e2b-9128f490ccfa")
@@ -6685,7 +6685,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25811"
+		(property "LCSC" "C23178"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
